@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on darwin)" generated="2025-08-30T08:55:45.014944" rpa="false" schemaversion="5">
+<suite id="s1" name="Carrinho-De-Compras" source="/Users/danicorrea/Documents/projects/AutomacaoTestes/turma7sab_automation/Robot Framework/Projeto03/carrinho-de-compras.robot">
+<test id="s1-t1" name="Adicionar produtos no carrinho de compras com sucesso" line="27">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:45.149727" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/v1/inventory.html'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-30T08:55:45.149410" elapsed="5.062108"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:50.225785" level="INFO">Clicking button 'xpath=//*[@id="inventory_container"]/div/div[1]/div[3]/button'.</msg>
+<arg>${PRODUCT_1}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:50.221554" elapsed="2.394126"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:52.616731" level="INFO">Clicking button 'xpath=//*[@id="inventory_container"]/div/div[2]/div[3]/button'.</msg>
+<arg>${PRODUCT_2}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.616223" elapsed="0.058356"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:52.675702" level="INFO">Clicking element 'xpath=//*[@id="shopping_cart_container"]/a'.</msg>
+<arg>${CART_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.675024" elapsed="0.103700"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CHECKOUT_BUTTON}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.779192" elapsed="0.014816"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:52.794571" level="INFO">Clicking element 'xpath=//*[@id="cart_contents_container"]/div/div[2]/a[2]'.</msg>
+<arg>${CHECKOUT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.794306" elapsed="0.115078"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${INPUT_FIRSTNAME}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.910184" elapsed="0.012415"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:52.923183" level="INFO">Typing text 'Pedro' into text field 'xpath=//*[@id="first-name"]'.</msg>
+<arg>${INPUT_FIRSTNAME}</arg>
+<arg>Pedro</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:52.922897" elapsed="0.206572"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.130151" level="INFO">Typing text 'Lucca' into text field 'xpath=//*[@id="last-name"]'.</msg>
+<arg>${INPUT_LASTNAME}</arg>
+<arg>Lucca</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.129802" elapsed="0.050018"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.180415" level="INFO">Typing text '20040007' into text field 'xpath=//*[@id="postal-code"]'.</msg>
+<arg>${INPUT_ZIPCODE}</arg>
+<arg>20040007</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.180137" elapsed="0.043148"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.224014" level="INFO">Clicking button 'xpath=//*[@id="checkout_info_container"]/div/form/div[2]/input'.</msg>
+<arg>${CONTINUE_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.223677" elapsed="0.117443"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LABEL_TOTAL}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.342596" elapsed="0.013406"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.372379" level="INFO">Element 'xpath=//*[@id="checkout_summary_container"]/div/div[2]/div[5]' contains text 'Item total: $39.98'.</msg>
+<arg>${LABEL_TOTAL}</arg>
+<arg>Item total: $39.98</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.356315" elapsed="0.016246"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.372978" level="INFO">Clicking element 'xpath=//*[@id="checkout_summary_container"]/div/div[2]/div[8]/a[2]'.</msg>
+<arg>${FINISH_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.372764" elapsed="0.107580"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SUCCESS_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.480664" elapsed="0.014394"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.505179" level="INFO">Element 'xpath=//*[@id="checkout_complete_container"]/h2' contains text 'THANK YOU FOR YOUR ORDER'.</msg>
+<arg>${SUCCESS_MESSAGE}</arg>
+<arg>THANK YOU FOR YOUR ORDER</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.495475" elapsed="0.009868"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-30T08:55:53.684920" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="carrinho_de_compras.png"&gt;&lt;img src="carrinho_de_compras.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>carrinho_de_compras.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-30T08:55:53.505570" elapsed="0.179551"/>
+</kw>
+<doc>Adiciona 2 produtos no carrinho e finaliza a compra</doc>
+<status status="PASS" start="2025-08-30T08:55:45.148391" elapsed="8.537164"/>
+</test>
+<status status="PASS" start="2025-08-30T08:55:45.018548" elapsed="8.668328"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Carrinho-De-Compras" id="s1" pass="1" fail="0" skip="0">Carrinho-De-Compras</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
